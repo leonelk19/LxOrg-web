@@ -5,7 +5,7 @@ export interface Venture {
   stage: string;
   tagline: string;
   description: string;
-  features: string[];
+  features?: string[];
   website?: string;
   objectives?: string[];
   note?: string;
@@ -36,6 +36,12 @@ export const ventures: Venture[] = [
     stage: "Concept and Pilot Planning",
     tagline: "Inspiring Excellence Through Competition.",
     description: "LX Olympiad is a proposed academic science competition designed to bring students and schools together through engaging educational challenges. The initiative will use LxQuiz as its digital competition and assessment platform.",
+    features: [
+      "Academic science challenges",
+      "School & student leaderboards",
+      "Powered by LxQuiz assessment engine",
+      "Recognizing academic excellence"
+    ],
     objectives: [
       "Encourage academic excellence",
       "Promote critical thinking",
